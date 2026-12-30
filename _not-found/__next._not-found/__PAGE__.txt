@@ -1,0 +1,55 @@
+1:"$Sreact.fragment"
+3:"/_next/static/chunks/15fl9tp7j4iku.js"
+4:I[92411,["$3"],"default"]
+5:I[12336,["$3"],"default"]
+6:I[71908,["$3"],"Analytics"]
+11:"ViewportBoundary"
+12:I[51506,["$3"],"$11"]
+13:"MetadataBoundary"
+14:I[51506,["$3"],"$13"]
+15:"$Sreact.suspense"
+:HL["/_next/static/chunks/3nm_i7g4hw6oa.css","style"]
+2:T611,(function(){try{
+var A=["/img/me.webp?v=624022f2cc","/img/cb/0.webp?v=624022f2cc","/img/cb/1.webp?v=624022f2cc","/img/cb/2.webp?v=624022f2cc","/img/cb/3.webp?v=624022f2cc","/img/cb/4.webp?v=624022f2cc","/img/cb/5.webp?v=624022f2cc","/img/cb/6.webp?v=624022f2cc","/img/cb/7.webp?v=624022f2cc","/img/cb/12.webp?v=624022f2cc","/img/avit/1.webp?v=624022f2cc","/img/avit/2.webp?v=624022f2cc","/img/avit/3.webp?v=624022f2cc","/img/avit/4.webp?v=624022f2cc","/img/avit/5.webp?v=624022f2cc","/img/avit/6.webp?v=624022f2cc","/img/avit/7.webp?v=624022f2cc","/img/clients/govelix.webp?v=624022f2cc","/img/clients/jdaprod.webp?v=624022f2cc","/img/clients/dulceria.webp?v=624022f2cc","/img/clients/amanda.webp?v=624022f2cc"],V="intro-veil",w=window;
+if(w.__intro)return;
+var s={total:A.length,loaded:0,images:[],listeners:[]};
+s.subscribe=function(fn){s.listeners.push(fn);return function(){var i=s.listeners.indexOf(fn);if(i>-1)s.listeners.splice(i,1)}};
+w.__intro=s;
+var st=document.createElement('style');st.id=V;st.textContent='body{visibility:hidden}';document.head.appendChild(st);
+function reveal(){var el=document.getElementById(V);if(el)el.remove()}
+setTimeout(reveal,10000);
+A.forEach(function(u){
+var img=new Image();s.images.push(img);
+var done=function(){if(img.__done)return;img.__done=true;s.loaded+=1;s.listeners.forEach(function(fn){fn(s.loaded,s.total)})};
+img.onload=function(){if(img.decode)img.decode().then(done,done);else done()};
+img.onerror=done;
+img.src=u;
+});
+}catch(e){try{window.__intro=window.__intro||{total:0,loaded:0}}catch(_){}}})()8:X
+b:X
+b:C
+c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":"$0:t:t:d:r:props:children:1:props:children:1:props:children:0:props:notFound:0:1:props:style","children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],"$Ld","$Le"]}]}]],null,"$Lf"]}],"p":"$@10","v":null,"s":"$8"}}]]
+9:[["children",{"s":"/_not-found","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3nm_i7g4hw6oa.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/15fl9tp7j4iku.js","async":true}]],["$","html",null,{"lang":"es","className":"y2aRga_variable _8NX9hq_variable bg-background","children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$2"}}]}],["$","body",null,{"className":"antialiased","children":[["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}],["$","$L6",null,{}]]}]]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L12",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#07090f"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","$L14",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$15",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Michel Armani — Backend y apps móviles"}],["$","meta","1",{"name":"description","content":"Desarrollador full-stack en Cuba. Construí Cuba Business, el sistema de un courier de Florida a Cuba, México, Venezuela y Colombia, y Avit, una plataforma de viajes con tarifas que cambia el operador."}],"$L16","$L17","$L18","$L19","$L1a","$L1b","$L1c","$L1d"]}]}],null]}],"$L1e"]}],"p":"$@1f","v":null,"s":"$8"}},"a":"$@20","u":"$@21","b":"LM4tiFHqW9wsV-bEkNMU5"}
+22:I[51506,["$3"],"OutletBoundary"]
+d:["$","h1",null,{"className":"next-error-h1","style":"$0:t:t:d:r:props:children:1:props:children:1:props:children:0:props:notFound:0:1:props:children:props:children:1:props:style","children":404}]
+e:["$","div",null,{"style":"$0:t:t:d:r:props:children:1:props:children:1:props:children:0:props:notFound:0:1:props:children:props:children:2:props:style","children":["$","h2",null,{"style":"$0:t:t:d:r:props:children:1:props:children:1:props:children:0:props:notFound:0:1:props:children:props:children:2:props:children:props:style","children":"This page could not be found."}]}]
+f:["$","$L22",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@23"}]}]
+16:["$","meta","2",{"name":"generator","content":"v0.app"}]
+17:["$","meta","3",{"property":"og:title","content":"Michel Armani — Backend y apps móviles"}]
+18:["$","meta","4",{"property":"og:description","content":"Cuba Business (courier de Florida al Caribe) y Avit (viajes urbanos en Venezuela), hechos de la base de datos al APK."}]
+19:["$","meta","5",{"property":"og:image","content":"http://localhost:3000/img/cb/0.webp"}]
+1a:["$","meta","6",{"name":"twitter:card","content":"summary_large_image"}]
+1b:["$","meta","7",{"name":"twitter:title","content":"Michel Armani — Backend y apps móviles"}]
+1c:["$","meta","8",{"name":"twitter:description","content":"Cuba Business (courier de Florida al Caribe) y Avit (viajes urbanos en Venezuela), hechos de la base de datos al APK."}]
+1d:["$","meta","9",{"name":"twitter:image","content":"http://localhost:3000/img/cb/0.webp"}]
+1e:["$","meta",null,{"name":"next-size-adjust","content":""}]
+8:300
+23:null
+21:true
+8:C
+20:0
+a:"$undefined"
+7:"$undefined"
+1f:"$undefined"
+10:"$undefined"
